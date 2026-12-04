@@ -64,3 +64,17 @@ In YAML file:
 Here is a visualization of the boundary map after the real-world navigation task.
 (Click to view the full navigation demo video)
 [![Video Demo](./assets/final_map.gif)](https://www.youtube.com/watch?v=GzunpivVaag)
+
+
+# Citation
+If you want to use BDM in your research or project, please cite:
+```
+@article{tang2026memory,
+  title={Memory-efficient boundary map for large-scale occupancy grid mapping},
+  author={Tang, Benxu and Ren, Yunfan and Cai, Yixi and Kong, Fanze and Liu, Wenyi and Zhu, Fangcheng and Yin, Longji and Shi, Liuyu and Zhang, Fu},
+  journal={The International Journal of Robotics Research},
+  pages={02783649261425266},
+  year={2026},
+  publisher={SAGE Publications, Sage UK: London, England}
+}
+```
