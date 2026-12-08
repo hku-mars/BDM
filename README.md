@@ -37,6 +37,8 @@ Please fill out this [Google Form](https://forms.gle/dqnk824Mb9oukVGL8) to reque
 
 Thank you very much for your interest in our work. Please feel free to open an issue or contact tangbenx@connect.hku.hk should you have any questions.
 
+If you find it useful, please consider starring the repo!
+
 ## Usage
 Currently, we provide two example rosbags (`hku.bag` and `kitti_00.bag`) so you can quickly test the code with a single command.
 ### How to launch
@@ -55,9 +57,6 @@ In launch file:
 
 - `resolution`: Change the mapping resolution
 - `debug_en`: Set to `false` to test the complete sequence
-
-In YAML file:
-
 
 
 # Highlight
